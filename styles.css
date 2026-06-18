@@ -1,0 +1,60 @@
+/* Reading view */
+.markdown-preview-view.is-readable-line-width .markdown-preview-sizer > div:has(table),
+.markdown-rendered.is-readable-line-width .markdown-preview-sizer > div:has(table),
+.markdown-preview-view .table-wrapper,
+.markdown-rendered .table-wrapper {
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+.markdown-preview-view table,
+.markdown-rendered table {
+  border: none;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 100% !important;
+}
+
+.markdown-preview-view table th,
+.markdown-preview-view table td,
+.markdown-rendered th,
+.markdown-rendered td {
+  border-left: none !important;
+  border-right: none !important;
+  border-top: none !important;
+  border-bottom: var(--table-border-width) solid var(--table-border-color) !important;
+  padding: 6px 8px !important;
+}
+
+.markdown-preview-view table th,
+.markdown-rendered th {
+  background-color: transparent !important;
+  font-weight: bold;
+}
+
+/* Source view / Live Preview, enable if needed.
+.markdown-source-view.mod-cm6 .cm-tableWidget {
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+.markdown-source-view.mod-cm6 .cm-tableWidget table {
+  border: none;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 100% !important;
+}
+
+.markdown-source-view.mod-cm6 .cm-tableWidget th,
+.markdown-source-view.mod-cm6 .cm-tableWidget td {
+  border-left: none !important;
+  border-right: none !important;
+  border-top: none !important;
+  border-bottom: var(--table-border-width) solid var(--table-border-color) !important;
+  padding: 12px 8px !important;
+}
+*/

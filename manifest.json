@@ -1,0 +1,9 @@
+{
+  "id": "ok-obsidian-plugin-table",
+  "name": "Ok Obsidian Plugin Table",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Apply a cleaner horizontal-divider table style to Obsidian rendered Markdown.",
+  "author": "ok de packages",
+  "isDesktopOnly": false
+}
